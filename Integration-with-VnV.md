@@ -1,1 +1,1 @@
-![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_sdk.png)
+![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_vnv.png)
