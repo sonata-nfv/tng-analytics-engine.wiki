@@ -1,1 +1,1 @@
-sequence diagram to be supported
+![](https://github.com/sonata-nfv/tng-policy-mngr/blob/master/images/policyruleengine.png)
