@@ -1,1 +1,1 @@
-Architecture diagram to be supported
+https://github.com/sonata-nfv/tng-profiler/blob/master/images/tng_profiler.png
