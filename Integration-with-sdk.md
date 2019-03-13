@@ -1,1 +1,1 @@
-sequence diagram to be supported
+![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_sdk.png)
