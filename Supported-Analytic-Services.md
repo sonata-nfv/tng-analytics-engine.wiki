@@ -1,4 +1,3 @@
-## Supported Analytic results
 Following are briefly presented all supported analytics services:
 
 | Analysis Service  | Description  | Result |
