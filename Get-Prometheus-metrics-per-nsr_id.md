@@ -11,8 +11,6 @@ The result of such a call is a JSONArray that contains all Prometheus metrics of
 A response example should be:
 ```
 {
-        "name": "getCorrelogram",
-        "description": "generation of correlogram with all high significant (positive and negative) correlation between the retrieved metrics from Prometheus for a specific network service",
-        "constraints":"no constraints. you can select as much metrics you wish. if metrics field is empty then all Prometheus available network service metrics will be participate at the analysis"
+     to be completed
 }   
 ```
