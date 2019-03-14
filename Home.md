@@ -9,6 +9,8 @@
 3. [[API reference|https://github.com/sonata-nfv/tng-policy-mngr/wiki/API-reference]]
 4. [[Integration with VnV|https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-VnV]]
 5. [[Integration with sdk|https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-sdk]]
+6. [[Supported Analytic Services|https://github.com/sonata-nfv/tng-profiler/wiki/Supported-Analytic-Services]]
+
 
 
 
