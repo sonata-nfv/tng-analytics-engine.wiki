@@ -13,7 +13,7 @@ Profiler component aims to provide insights for the efficiency of the VNFs and N
     * [Get metrics](https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id)
     * [Execute Analytic Service for vnv test](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-test)
     * [Execute Analytic Service for sdk experiment](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-experiment)
-    * [Execute Analytic Service for sp ns](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-network-service)
+    * [Execute Analytic Service for sp network service](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-network-service)
   * [Integration with VnV](https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-VnV)
   * [Integration with SDK](https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-sdk)
   * [Supported Analytic Services](https://github.com/sonata-nfv/tng-profiler/wiki/Supported-Analytic-Services)
