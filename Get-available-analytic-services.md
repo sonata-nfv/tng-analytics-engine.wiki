@@ -7,10 +7,10 @@
 The result of such a call is a JSONArray that contains all information regarding the available analytic services
 The fields to get back are: 
 
-**name**: the name of the analytic service 
-**URI**: the URI of the analytic service 
-**description**: description of what the analytic service offers
-**constraints**: constraints of the the analytic service (ex. the first metric to send will be considered as the dependent variable of the analysis)
+* **name**: the name of the analytic service 
+* **URI**: the URI of the analytic service 
+* **description**: description of what the analytic service offers
+* **constraints**: constraints of the the analytic service (ex. the first metric to send will be considered as the dependent variable of the analysis)
 
 A response example should be:
 ```
