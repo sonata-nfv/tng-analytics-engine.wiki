@@ -10,7 +10,7 @@ see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-avail
 see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id
 
 #### 5. Execute analytic service 
-see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-test
 
 #### 6. Request Test information (VnV Dependence)
 
