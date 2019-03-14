@@ -40,4 +40,8 @@ A response example should be:
 ```
 #### 3. Get available analytic services
 
-see more detaills here
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services
+
+#### 3. Get Prometheus metrics created within the test execution
+
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-metrics-per-nsr_id
