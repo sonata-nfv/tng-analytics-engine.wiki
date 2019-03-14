@@ -3,7 +3,7 @@ A detailed description of the needed APIs from the VnV is also presented.
 
 ![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence-vnv.png)
 
-#### Request test information
+#### 2. Request Test information
 
 **Scope:** This functionality is used for retrieving the metadata of a VnV test that has been successfully completed.
 
@@ -38,3 +38,6 @@ A response example should be:
         "report_data": "http://blabla/bla"
 }   
 ```
+#### 3. Get available analytic services
+
+see more detaills here
