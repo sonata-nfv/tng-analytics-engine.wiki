@@ -1,7 +1,7 @@
 The following sequence diagram highlights how the profiler component can be used within the VnV 5GTango Component.  
 A detailed description of the needed APIs from the VnV is also presented.
 
-![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence-vnv.png)
+![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_vnv.png)
 
 #### 2. Get available analytic services
 see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services
