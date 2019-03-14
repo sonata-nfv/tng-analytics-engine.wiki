@@ -49,7 +49,10 @@ A response example should be:
 ```
 
 #### 7. Request monitoring metrics  (Monitoring manager Dependence)
-see more detaills here https://github.com/sonata-nfv/son-monitor/wiki/API-reference
+
+Consume the "Metrics per service" of the monitoring manager.   
+``` HTTP GET /api/v2/services/{nsr_id}/metrics ```
+This API returns all metrics per network service record. For more info, see detaills here: https://github.com/sonata-nfv/son-monitor/wiki/API-reference
 
 #### 8. Request time series data (Prometheus Dependence)
 see more detaills here https://prometheus.io/docs/prometheus/latest/querying/basics/
