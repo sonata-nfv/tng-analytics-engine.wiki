@@ -3,7 +3,7 @@ A detailed description of the needed APIs from the VnV is also presented.
 
 ![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence-vnv.png)
 
-#### 2. Request Test information
+#### 2. Request Test information (VnV Dependence)
 
 **Scope:** This functionality is used for retrieving the metadata of a VnV test that has been successfully completed.
 
@@ -39,23 +39,16 @@ A response example should be:
 }   
 ```
 #### 3. Get available analytic services
-
 see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services
 
 #### 4. Get Prometheus metrics created within the test execution
-
 see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id
 
 #### 5. Execute analytic service 
-
 see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
 
-#### 6. Request monitoring metrics
+#### 6. Request monitoring metrics  (Monitoring manager Dependence)
+see more detaills here https://github.com/sonata-nfv/son-monitor/wiki/API-reference
 
-see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
-
-#### 7. Request time series data 
-see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
-
-
-see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
+#### 7. Request time series data (Prometheus Dependence)
+see more detaills here https://prometheus.io/docs/prometheus/latest/querying/basics/
