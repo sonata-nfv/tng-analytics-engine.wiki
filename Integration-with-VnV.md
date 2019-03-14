@@ -42,6 +42,20 @@ A response example should be:
 
 see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services
 
-#### 3. Get Prometheus metrics created within the test execution
+#### 4. Get Prometheus metrics created within the test execution
 
-see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-metrics-per-nsr_id
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id
+
+#### 5. Execute analytic service 
+
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
+
+#### 6. Request monitoring metrics
+
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
+
+#### 7. Request time series data 
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
+
+
+see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service
