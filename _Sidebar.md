@@ -1,6 +1,6 @@
  * [Home](https://github.com/sonata-nfv/tng-profiler/wiki)
   * [Architecture](https://github.com/sonata-nfv/tng-profiler/wiki/Architecture)
-  * [APis](https://github.com/sonata-nfv/tng-profiler/wiki/APIs)
+  * [APIs](https://github.com/sonata-nfv/tng-profiler/wiki/APIs)
     * [Get available analytic services](https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services)
   * [Integration with VnV](https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-VnV)
   * [Integration with SDK](https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-sdk)
