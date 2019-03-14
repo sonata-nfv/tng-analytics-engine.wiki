@@ -7,5 +7,8 @@
 1. [[Architecture|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Introduction]]
 2. [[Usage documentation and API reference|https://github.com/sonata-nfv/tng-policy-mngr/wiki/Usage-documentation]]
 3. [[API reference|https://github.com/sonata-nfv/tng-policy-mngr/wiki/API-reference]]
+4. [[Integration with VnV|https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-VnV]]
+5. [[Integration with sdk|https://github.com/sonata-nfv/tng-profiler/wiki/Integration-with-sdk]]
+
 
 
