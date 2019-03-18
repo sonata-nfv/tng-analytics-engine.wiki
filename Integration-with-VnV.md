@@ -39,12 +39,12 @@ A response example should be:
 ```
 {
         "test_uuid": "4e501091-ab62-4a24-8b2e-b89015ef752c",
-        "start_datetine": "2019-03-04T08:00:30.781Z",
-        "end_datetine": "2019-03-04T08:20:30.781Z",
+        "started_at": "2019-03-04T08:00:30.781Z",
+        "ended_at": "2019-03-04T08:20:30.781Z",
         "instance_uuid":"619ba21d-a436-fc2e-8162-3ad941868901",
         "status": "SUCCESSFUL",
         "tester_result_text": "bla bla bla",
-        "details": "JSONObject"
+        "details": "Here goes a JSONObject"
 }   
 ```
 
