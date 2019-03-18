@@ -27,7 +27,7 @@ see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-A
 The result of such a call is a JSONObject that contains all information regarding the execution and results of the realized test.
 The fields to get back should be: 
 
-* **test_id**: refers to the test id that has been executed within the Vnv platform 
+* **test_uuid**: refers to the test id that has been executed within the Vnv platform 
 * **start_datetine**: The datetime the test started to be executed. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
 * **end_datetine**: The datetime the test was finished. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
 * **nsr_id**: The network service record id that was tested
