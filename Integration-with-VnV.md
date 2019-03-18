@@ -30,21 +30,21 @@ The fields to get back should be:
 * **test_uuid**: refers to the test id that has been executed within the Vnv platform 
 * **start_datetine**: The datetime the test started to be executed. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
 * **end_datetine**: The datetime the test was finished. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
-* **nsr_id**: The network service record id that was tested (Is this the **instance_uuid** field from the [test results queries](https://github.com/sonata-nfv/tng-gtk-vnv/wiki/test-results-queries) ??)
+* **instance_uuid**: The network service record id that was tested 
 * **status**: The status of the test. Two options can be found here SUCCESSFUL of FAILED
-* **report_info**: Text that contains details about the realized test  (Is this the **tester_result_text** field from the [test results queries](https://github.com/sonata-nfv/tng-gtk-vnv/wiki/test-results-queries) ?? )
-* **report_data**: Data generated within the test execution. The proposed url will contain any test raw data. These data should not be timeseries data. if so, should be pushed instead to Prometheus. (is the the **details** field from  the [test results queries](https://github.com/sonata-nfv/tng-gtk-vnv/wiki/test-results-queries) ??)
+* **tester_result_text**: Text that contains details about the realized test  
+* **details**: Data generated within the test execution. These raw data should not be timeseries data. if so, should be pushed instead to Prometheus.
 
 A response example should be:
 ```
 {
-        "test_id": "4e501091-ab62-4a24-8b2e-b89015ef752c",
+        "test_uuid": "4e501091-ab62-4a24-8b2e-b89015ef752c",
         "start_datetine": "2019-03-04T08:00:30.781Z",
         "end_datetine": "2019-03-04T08:20:30.781Z",
-        "nsr_id":"619ba21d-a436-fc2e-8162-3ad941868901",
+        "instance_uuid":"619ba21d-a436-fc2e-8162-3ad941868901",
         "status": "SUCCESSFUL",
-        "report_info": "bla bla bla",
-        "report_data": "http://blabla/bla"
+        "tester_result_text": "bla bla bla",
+        "details": "JSONObject"
 }   
 ```
 
