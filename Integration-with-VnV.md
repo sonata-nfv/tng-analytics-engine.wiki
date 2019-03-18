@@ -28,8 +28,8 @@ The result of such a call is a JSONObject that contains all information regardin
 The fields to get back should be: 
 
 * **test_uuid**: refers to the test id that has been executed within the Vnv platform 
-* **start_datetine**: The datetime the test started to be executed. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
-* **end_datetine**: The datetime the test was finished. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
+* **started_at**: The datetime the test started to be executed. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
+* **endeded_at**: The datetime the test was finished. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
 * **instance_uuid**: The network service record id that was tested 
 * **status**: The status of the test. Two options can be found here SUCCESSFUL of FAILED
 * **tester_result_text**: Text that contains details about the realized test  
