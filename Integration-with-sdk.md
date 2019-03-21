@@ -1,7 +1,7 @@
 #### Metrics Types
 Data that are generated from the tng-sdk-benchmark can be of a **Type**:
 * **container specific** such as: cpu_usage_total_usage (common in all experiments)
-* **system under test** specific such as: cpu_cores, mem_max (is this common in all experiments ??)
+* **system under test** specific such as: cpu_cores, mem_max (is this common in all experiments?)
 * **network service specific** such as: TO BE COMPLETED (can we have an example here?)
 
 ####  Metrics Naming 
