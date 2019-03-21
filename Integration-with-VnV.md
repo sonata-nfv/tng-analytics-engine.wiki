@@ -34,8 +34,8 @@ The fields to get back should be:
 * **ended_at**: The datetime the test was finished. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)
 * **instance_uuid**: The network service record id that was tested 
 * **status**: The status of the test. Two options can be found here SUCCESSFUL of FAILED
-* **result**: Text that contains details about the realized test  
-* **details**: Data generated within the test execution. These raw data should not be timeseries data. if so, should be pushed instead to Prometheus.
+* **results**: JSONObject data that contains the results of the realized test. These raw data should not be timeseries data. if so, should be pushed instead to Prometheus.  
+* **details**: JSONObject data generated within the test execution. These raw data should not be timeseries data. if so, should be pushed instead to Prometheus.
 
 A response example should be:
 ```
@@ -45,8 +45,8 @@ A response example should be:
         "ended_at": "2019-03-04T08:20:30.781Z",
         "instance_uuid":"619ba21d-a436-fc2e-8162-3ad941868901",
         "status": "SUCCESSFUL",
-        "tester_result_text": "bla bla bla",
-        "details": "Here goes a JSONObject"
+        "results": "JSONObject",
+        "details": "JSONObject"
 }   
 ```
 
