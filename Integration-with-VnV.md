@@ -16,15 +16,15 @@ see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-A
 
 **Scope:** This functionality is used for retrieving the metadata of a VnV test that has been successfully completed.
 
-**REST - API:** <http://Gatekeeper_ip:port/test_results/{test_id}>  
+**REST - API:** <http://Gatekeeper_ip:port/test_results/{test_uuid}>  
 See the specification from the VnV side here:  
 https://github.com/sonata-nfv/tng-rep/wiki/Test-Result-Repositories#trrtest-suite-results
 
-**GET parameters :** test_id 
+**GET parameters :** test_uuid 
 
 **Parameter Explanation**
 
-**test_id**: refers to the test id that has been executed within the Vnv platform 
+**test_uuid**: refers to the test uuid that has been executed within the Vnv platform 
 
 The result of such a call is a JSONObject that contains all information regarding the execution and results of the realized test.
 The fields to get back should be: 
