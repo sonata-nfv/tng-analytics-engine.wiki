@@ -16,7 +16,7 @@ see more detaills here https://github.com/sonata-nfv/tng-profiler/wiki/Execute-A
 
 **Scope:** This functionality is used for retrieving the metadata of a VnV test that has been successfully completed.
 
-**REST - API:** <http://Gatekeeper_ip:port/test_results/{test_uuid}>  
+**REST - API:** <http://gatekeeper_dns/tests/results/{test_uuid}>  
 See the specification from the VnV side here:  
 https://github.com/sonata-nfv/tng-rep/wiki/Test-Result-Repositories#trrtest-suite-results
 
