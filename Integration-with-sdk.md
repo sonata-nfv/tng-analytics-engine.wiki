@@ -80,7 +80,7 @@ mn_mp_output_vdu01_networks__eth0__rx_bytes {ns_id:"ns-1vnf-ids-suricata",experi
   * `[{ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"}]` gets all generated metrics for the specific network and only for the specific experiment
   * `[{ns_id:"ns-1vnf-ids-suricata",experiment_id:"cpu_limitation"},{ns_id:"ns-1vnf-ids-suricata",experiment_id:"memory_limitation"}]` gets all metrics for the specific network and for two different experiments (_note3: we should examine whether is meaningful to join data from different experiments_ )
 * monitoring metrics without dimensions as a JSONArray:
-  `[mn_mp_output_vdu01_cpu_stats__online_cpus_int,mn_mp_output_vdu01_networks__eth0__rx_bytes]` (get these metrics and all their available dimensions)
+  * `[mn_mp_output_vdu01_cpu_stats__online_cpus_int,mn_mp_output_vdu01_networks__eth0__rx_bytes]` (get these metrics and all their available dimensions)
  
 
 
