@@ -38,7 +38,7 @@ If metrics come for a specific network service and experiment tabular format wil
 | ... | ... |...|...|
 | tn | valuen1 |valuen2|valuen3|
 
-If metrics come for a specific network service and more than one experiments, tabular format will be like this:
+If metrics come for a specific network service and more than one experiments, tabular format will be like this:  
 (_Note4: In case we have to run a profiling analysis upon data that come from different experiments we can only get metrics that are common in all experiments_)
 
 Experiment 1:
@@ -57,10 +57,10 @@ Experiment 2:
 | ... | ... |...|...|
 | tk | valunk1 |valuek3|valuek4|
 
-Result Dataset to be analyzed:
+Result Dataset to be analyzed:  
+(_Note5: m1' & m3' do not include the dimension info so as to be feasible to get matched_)
 
-
-| timestamp | m1 | m3 |
+| timestamp | m1' | m3' |
 | ----------| --- | --- | 
 | t1 | value11 |value13|
 | ... | ... |...|
