@@ -1,3 +1,5 @@
+![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_sdk.png)
+
 #### Metrics Types
 Data that are generated from the tng-sdk-benchmark can be of a **Type**:
 * **container specific** such as: cpu_usage_total_usage (common in all experiments)
@@ -82,11 +84,5 @@ mn_mp_output_vdu01_networks__eth0__rx_bytes {ns_id:"ns-1vnf-ids-suricata",experi
 * monitoring metrics without dimensions as a JSONArray:
   * `[mn_mp_output_vdu01_cpu_stats__online_cpus_int,mn_mp_output_vdu01_networks__eth0__rx_bytes]` (get these metrics and all their available dimensions)
  
-
-
-
-
-
-![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_sdk.png)
 
 
