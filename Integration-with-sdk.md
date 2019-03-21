@@ -8,9 +8,9 @@ Data that are generated from the tng-sdk-benchmark can be of a **Type**:
 Taking under consideration Prometheus best practices for naming:  
  https://prometheus.io/docs/practices/naming/
 
-| container name | metric name | dimensions|
+| container name | monitoring name | dimensions|
 | ----------| --- | --- |
-| cname| metricname | ns_id & experiment_id| 
+| cname| monitoring name | ns_id & experiment_id| 
 
 eg. `mn_mp_output_vdu01_cpu_stats__online_cpus_int {ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"}`
 
