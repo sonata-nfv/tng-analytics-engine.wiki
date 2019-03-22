@@ -18,7 +18,6 @@
 Some examples are:
 
 See how two specific metrics are related between them:
-
 ```
 {
 	"start":"2019-03-04T07:30:30.781Z",
@@ -29,8 +28,7 @@ See how two specific metrics are related between them:
 }
 ```
 
-See via a chord diagram how all metrics coming from the `ns-1vnf-ids-suricata` network service are related between them.
-
+See via a chord diagram how all metrics coming from the `ns-1vnf-ids-suricata` network service are related between them:
 ```
 {
 	"start":"2019-03-04T07:30:30.781Z",
@@ -38,6 +36,17 @@ See via a chord diagram how all metrics coming from the `ns-1vnf-ids-suricata` n
 	"step":"10s",
         "name": "chordDiagram",
 	"dimensions": [{ns_id:"ns-1vnf-ids-suricata"}]
+}
+```
+
+See via a chord diagram how all metrics coming from the `ns-1vnf-calibration-stress` network service for two specific experiments (`cpu_limitation` &  `memory_limitation`)  are related between them:
+```
+{
+	"start":"2019-03-04T07:30:30.781Z",
+	"end":"2019-03-04T17:30:30.781Z",
+	"step":"10s",
+        "name": "chordDiagram",
+	"dimensions": [{ns_id:"ns-1vnf-calibration-stress",experiment_id:"cpu_limitation"},{ns_id:"ns-1vnf-calibration-stress",experiment_id:"memory_limitation"}]
 }
 ```
 
