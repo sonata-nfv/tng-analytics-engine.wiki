@@ -20,14 +20,14 @@ _Note1: if we will use Prometheus putting the ns_id and experiment_id as a dimen
 example: `mn_mp_output_vdu01_cpu_stats__online_cpus_int_ns-1vnf-ids-suricata_suricata_performance`_  
 
 _Note2: Some data in csv format can be:_
-* [existing csv format](http://google.com)
+* [existing csv format](https://github.com/sonata-nfv/tng-profiler/blob/master/files/results_complete.csv)
   * Question: What is the preread and read?
   * Tip: Columns that contain arrays should be split
   * Tip: Timestamp values should be unique (not repeated within the column values)
   * Tip: id column can be removed since timestamp can be used as primary key id
 
-* [clean existing csv format](http://google.com)
-* [proposed csv format](http://google.com)
+* [clean existing csv format](https://github.com/sonata-nfv/tng-profiler/blob/master/files/clean_results.csv)
+* [proposed csv format](https://github.com/sonata-nfv/tng-profiler/blob/master/files/new_results.csv)
 
 ####  Metrics Structure 
 
