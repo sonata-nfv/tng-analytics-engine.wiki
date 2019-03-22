@@ -15,6 +15,31 @@
         "metrics-keyword": "JSONArray. This is an optional field",
 }
 ```
+Some examples are:
+
+See how two specific metrics are related between them:
+
+```
+{
+	"start":"2019-03-04T07:30:30.781Z",
+	"end":"2019-03-04T17:30:30.781Z",
+	"step":"10s",
+        "name": "linearRegression",
+	"metrics": [mn_mp_output_vdu01_cpu_stats__online_cpus_int{ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"}, mn_mp_output_vdu01_networks__eth0__rx_bytes {ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"} ]
+}
+```
+
+See via a chord diagram how all metrics coming from the `ns-1vnf-ids-suricata` network service are related between them.
+
+```
+{
+	"start":"2019-03-04T07:30:30.781Z",
+	"end":"2019-03-04T17:30:30.781Z",
+	"step":"10s",
+        "name": "chordDiagram",
+	"dimensions": [{ns_id:"ns-1vnf-ids-suricata"}]
+}
+```
 
 The result of such a call is a JSONArray that contains a set of urls where the end user can see the profiling analysis results.
 
