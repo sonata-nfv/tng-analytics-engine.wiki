@@ -4,15 +4,15 @@
 Data that are generated from the tng-sdk-benchmark can be of a **Type**:
 * **container specific** such as: cpu_usage_total_usage (common in all experiments)
 * **system under test** specific such as: cpu_cores, mem_max (is this common in all experiments?)
-* **network service specific** such as: TO BE COMPLETED (can we have an example here?)
+* **VNF specific** such as: TO BE COMPLETED (can we have an example here?)
 
 ####  Metrics Naming 
 Taking under consideration Prometheus best practices for naming:  
  https://prometheus.io/docs/practices/naming/
 
-| container name | monitoring name | dimensions|
+| container name | monitoring parameter | dimensions|
 | ----------| --- | --- |
-| cname| monitoring name | ns_id & experiment_id| 
+| cname| monitoring parameter | ns_id & experiment_id| 
 
 eg. `mn_mp_output_vdu01_cpu_stats__online_cpus_int {ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"}`
 
