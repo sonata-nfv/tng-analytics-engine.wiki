@@ -69,7 +69,8 @@ Result Dataset to be analyzed:
 | tk | valunk1 |valuek3|
 
 #### Profiling
-For more details see API defined [here](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-experiment) . _Profiler is operating as a web server right now, so it's execution is done via curl requests but we foresee to support also a CLI operation mode._
+For more details see API defined [here (getting data via Prometheus)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-experiment(s)----Prometheus) and [here (getting data via csv)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-sdk-experiment-(input-from-csv)).  
+_Profiler is operating as a web server right now, so it's execution is done via curl requests but we foresee to support also a CLI operation mode._
 End user just has to provide:
 * The time period (`start_timestap`/`end_timestap`) (*)
 * the metrics list as an (JSONArray):  
