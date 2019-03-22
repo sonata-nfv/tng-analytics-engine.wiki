@@ -71,19 +71,6 @@ Result Dataset to be analyzed:
 #### Profiling
 For more details see API defined [here (getting data via Prometheus)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-experiment(s)----Prometheus) and [here (getting data via csv)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-sdk-experiment-(input-from-csv)).  
 _Profiler is operating as a web server right now, so it's execution is done via curl requests but we foresee to support also a CLI operation mode._  
-End user just has to provide:
-* The time period (`start_timestap`/`end_timestap`) (*)
-* the metrics list as an (JSONArray):  
-`[mn_mp_output_vdu01_cpu_stats__online_cpus_int{ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"},  
-mn_mp_output_vdu01_networks__eth0__rx_bytes {ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"}
-  ]`  
-  if metrics are left empty then all available Prometheus metrics will participate to the analytic process
-* The dimensions as a JSONArray:
-  * `[{ns_id:"ns-1vnf-ids-suricata"}]` gets all generated metrics for the specific network service
-  * `[{ns_id:"ns-1vnf-ids-suricata",experiment_id:"suricata_performance"}]` gets all generated metrics for the specific network and only for the specific experiment
-  * `[{ns_id:"ns-1vnf-ids-suricata",experiment_id:"cpu_limitation"},{ns_id:"ns-1vnf-ids-suricata",experiment_id:"memory_limitation"}]` gets all metrics for the specific network and for two different experiments (_note3: we should examine whether is meaningful to join data from different experiments_ )
-* monitoring metrics without dimensions as a JSONArray:
-  * `[mn_mp_output_vdu01_cpu_stats__online_cpus_int,mn_mp_output_vdu01_networks__eth0__rx_bytes]` (get these metrics and all their available dimensions)
- 
+
 
 
