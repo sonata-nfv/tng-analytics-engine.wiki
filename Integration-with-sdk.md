@@ -1,3 +1,6 @@
+
+The overview of the interaction between the Profiler and the tng-sdk-benchmark is as follows:
+
 ![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/profiling_sequence_sdk.png)
 
 #### Metrics Types
