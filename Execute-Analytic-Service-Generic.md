@@ -37,6 +37,29 @@ A response example should be:
 ```
 see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
 
+## Scatter plot with embedded linear regression model
+See via a cScatter plot how all two metrics depend on each other based on their linear regression model:
+```
+{"start":"2019-04-10T12:00:00.781Z",
+	"end":"2019-04-10T13:00:00.781Z",
+	"step":"3m",
+    "name":"/ocpu/library/Physiognomica/R/combinePrometheusMetrics",
+    "vendor":"matilda",
+	"enriched":true,
+	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_system_load_load_average{chart='system.load',dimension='load15',family='load',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}","netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_system_cpu_time___average{chart='apps.cpu_system',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
+	
+}
+```
+
+A response example should be:
+```
+[
+"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/finaldata.csv",
+"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/metricsCombination.html"
+]
+```
+see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
+
 ## Time series decomposition
 Decompose a Prometheus time series metric.
 
