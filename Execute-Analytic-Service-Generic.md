@@ -30,13 +30,33 @@ A response example should be:
 ```
 [
 "http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/correlation_page.html",
-"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/correlation_matrix.csv` 
-"http://opencpu_server/ocpu/tmp/x052365bdc6d09a/files/correlation_matrix.json ` 
-"http://opencpu_server/ocpu/tmp/x0d8b61dcbe8022/files/metrics_appendix_simple.csv`
+"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/correlation_matrix.csv",
+"http://opencpu_server/ocpu/tmp/x052365bdc6d09a/files/correlation_matrix.json",
+"http://opencpu_server/ocpu/tmp/x0d8b61dcbe8022/files/metrics_appendix_simple.csv
 ]
 see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
       
 ```
+## Time series decomposition
+Decompose a Prometheus time series metric.
 
+```
+{"start":"2019-04-10T12:00:00.781Z",
+	"end":"2019-04-10T13:00:00.781Z",
+	"step":"3m",
+    "name":"/ocpu/library/Physiognomica/R/timeSeriesDecomposition",
+    "vendor":"matilda",
+	"enriched":true,
+	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_user_cpu_time___average{chart='apps.cpu_user',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
+
+}
+```
+
+A response example should be:
+```
+[
+"http://opencpu_server/ocpu/tmp/x04a7458364f4bb/graphics/1"
+]
+see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
 
 
