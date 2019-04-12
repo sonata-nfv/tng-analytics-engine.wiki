@@ -35,6 +35,7 @@ A response example should be:
 ]
 ```
 see specific example call: [ChordDiagramSampleCall.txt](https://github.com/ubitech/tng-profiler/blob/master/files/ChordDiagramSampleCall.txt)
+and html result file : [indicative_results](https://github.com/ubitech/tng-profiler/tree/master/files/results)
 
 ## Scatter plot with embedded linear regression model
 See via a cScatter plot how all two metrics depend on each other based on their linear regression model:
@@ -58,6 +59,7 @@ A response example should be:
 ]
 ```
 see specific example call: [linearRegressionSampleCall.txt](https://github.com/ubitech/tng-profiler/blob/master/files/linearRegressionSampleCall.txt)
+and html result file : [indicative_results](https://github.com/ubitech/tng-profiler/tree/master/files/results)
 
 ## Time series decomposition
 Decompose a Prometheus time series metric.
@@ -81,5 +83,7 @@ A response example should be:
 ]
 ```
 see specific example call: [TimeSeriesDecomposition.txt](https://github.com/ubitech/tng-profiler/blob/master/files/TimeSeriesDecomposition.txt)
+and html result file : [indicative_results](https://github.com/ubitech/tng-profiler/tree/master/files/results)
+
 
 
