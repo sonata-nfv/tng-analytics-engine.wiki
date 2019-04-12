@@ -20,7 +20,7 @@ See via a chord diagram how all metrics coming from an application graph are rel
 {"start":"2019-04-10T12:00:00.781Z",
 	"end":"2019-04-10T13:00:00.781Z",
 	"step":"3m",
-    "name":"/ocpu/library/Physiognomica/R/getChordDiagramFromPrometheusMetrics",
+    "name":"ChordDiagram",
     "vendor":"matilda",
 	"enriched":true,
 	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:X2eHHQdkBW_system_softirqs_softirqs_persec_average{chart='system.softirqs',dimension='BLOCK',family='softirqs',instance='[fca7:9e35:c403:630f:939a:ecb3:9cef:b487]:19999',job='netdata'}",..........,"netdata:jmSRafpAkY:Gi2E9NYbxy:X2eHHQdkBW_net_packets_packets_persec_average{chart='cgroup_x2ehhqdkbw.net_packets_eth0',dimension='multicast',family='net eth0',instance='[fca7:9e35:c403:630f:939a:ecb3:9cef:b487]:19999',job='netdata'}"]
@@ -43,7 +43,7 @@ See via a cScatter plot how all two metrics depend on each other based on their 
 {"start":"2019-04-10T12:00:00.781Z",
 	"end":"2019-04-10T13:00:00.781Z",
 	"step":"3m",
-    "name":"/ocpu/library/Physiognomica/R/combinePrometheusMetrics",
+    "name":"LinearRegression",
     "vendor":"matilda",
 	"enriched":true,
 	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_system_load_load_average{chart='system.load',dimension='load15',family='load',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}","netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_system_cpu_time___average{chart='apps.cpu_system',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
@@ -67,7 +67,7 @@ Decompose a Prometheus time series metric.
 {"start":"2019-04-10T12:00:00.781Z",
 	"end":"2019-04-10T13:00:00.781Z",
 	"step":"3m",
-    "name":"/ocpu/library/Physiognomica/R/timeSeriesDecomposition",
+    "name":"TimeSeriesDecomposition",
     "vendor":"matilda",
 	"enriched":true,
 	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_user_cpu_time___average{chart='apps.cpu_user',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
