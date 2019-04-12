@@ -35,7 +35,7 @@ A response example should be:
 "http://opencpu_server/ocpu/tmp/x0d8b61dcbe8022/files/metrics_appendix_simple.csv
 ]
 ```
-see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
+see specific example call: [ChordDiagramSampleCall.txt](https://github.com/ubitech/tng-profiler/blob/master/files/ChordDiagramSampleCall.txt)
 
 ## Scatter plot with embedded linear regression model
 See via a cScatter plot how all two metrics depend on each other based on their linear regression model:
@@ -58,7 +58,7 @@ A response example should be:
 "http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/metricsCombination.html"
 ]
 ```
-see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
+see specific example call: [linearRegressionSampleCall.txt](https://github.com/ubitech/tng-profiler/blob/master/files/linearRegressionSampleCall.txt)
 
 ## Time series decomposition
 Decompose a Prometheus time series metric.
@@ -81,6 +81,6 @@ A response example should be:
 "http://opencpu_server/ocpu/tmp/x04a7458364f4bb/graphics/1"
 ]
 ```
-see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
+see specific example call: [TimeSeriesDecomposition.txt](https://github.com/ubitech/tng-profiler/blob/master/files/TimeSeriesDecomposition.txt)
 
 
