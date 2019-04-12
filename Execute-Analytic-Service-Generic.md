@@ -35,6 +35,7 @@ A response example should be:
 "http://opencpu_server/ocpu/tmp/x0d8b61dcbe8022/files/metrics_appendix_simple.csv
 ]
 ```
+see specific example call: [ChordDiagramSampleCall.txt](http://google.gr)
 
 ## Time series decomposition
 Decompose a Prometheus time series metric.
