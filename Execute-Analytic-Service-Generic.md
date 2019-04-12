@@ -1,4 +1,3 @@
-## Profiler API's
 **Scope:** This functionality is used for realizing an analysis upon any monitored Prometheus metrics.
 
 **REST - API:** <http://profiler_server_IP_address/analytic_service>
