@@ -9,7 +9,9 @@
         "end": "The datetime the experiment(s) stopped to be executed. This timestamp should be synchronized (use the same clock with the Prometheus timestamps)",
         "name": "String with the name of the analytic service",
         "step": "The frequency of getting data from Prometheus. This is an optional field",
-	"metrics": "JSONArray. This is an optional field"
+        "vendor": "Vendor name. supported names are 5gtango, k8s, matilda",
+	"metrics": "JSONArray. This is an optional field",
+        "callback": "callback url for posting by GET the analytic service results status"
 }
 ```
 Some examples are:
@@ -19,10 +21,9 @@ See via a chord diagram how all metrics coming from an application graph are rel
 {"start":"2019-04-10T12:00:00.781Z",
 	"end":"2019-04-10T13:00:00.781Z",
 	"step":"3m",
-    "name":"ChordDiagram",
-    "vendor":"matilda",
-	"enriched":true,
-	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:X2eHHQdkBW_system_softirqs_softirqs_persec_average{chart='system.softirqs',dimension='BLOCK',family='softirqs',instance='[fca7:9e35:c403:630f:939a:ecb3:9cef:b487]:19999',job='netdata'}",..........,"netdata:jmSRafpAkY:Gi2E9NYbxy:X2eHHQdkBW_net_packets_packets_persec_average{chart='cgroup_x2ehhqdkbw.net_packets_eth0',dimension='multicast',family='net eth0',instance='[fca7:9e35:c403:630f:939a:ecb3:9cef:b487]:19999',job='netdata'}"]
+        "name":"ChordDiagram",
+        "vendor":"matilda",
+        "metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:X2eHHQdkBW_system_softirqs_softirqs_persec_average{chart='system.softirqs',dimension='BLOCK',family='softirqs',instance='[fca7:9e35:c403:630f:939a:ecb3:9cef:b487]:19999',job='netdata'}",..........,"netdata:jmSRafpAkY:Gi2E9NYbxy:X2eHHQdkBW_net_packets_packets_persec_average{chart='cgroup_x2ehhqdkbw.net_packets_eth0',dimension='multicast',family='net eth0',instance='[fca7:9e35:c403:630f:939a:ecb3:9cef:b487]:19999',job='netdata'}"]
 ```
 
 A response example should be:
@@ -43,9 +44,8 @@ See via a cScatter plot how all two metrics depend on each other based on their 
 {"start":"2019-04-10T12:00:00.781Z",
 	"end":"2019-04-10T13:00:00.781Z",
 	"step":"3m",
-    "name":"LinearRegression",
-    "vendor":"matilda",
-	"enriched":true,
+        "name":"LinearRegression",
+        "vendor":"matilda",
 	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_system_load_load_average{chart='system.load',dimension='load15',family='load',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}","netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_system_cpu_time___average{chart='apps.cpu_system',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
 	
 }
@@ -68,9 +68,8 @@ Decompose a Prometheus time series metric.
 {"start":"2019-04-10T12:00:00.781Z",
 	"end":"2019-04-10T13:00:00.781Z",
 	"step":"3m",
-    "name":"TimeSeriesDecomposition",
-    "vendor":"matilda",
-	"enriched":true,
+        "name":"TimeSeriesDecomposition",
+        "vendor":"matilda",
 	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_user_cpu_time___average{chart='apps.cpu_user',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
 
 }
@@ -79,7 +78,8 @@ Decompose a Prometheus time series metric.
 A response example should be:
 ```
 [
-"http://opencpu_server/ocpu/tmp/x04a7458364f4bb/graphics/1"
+"http://opencpu_server/ocpu/tmp/x0070e5f26d1d9d/files/time_series_decomposition.html",
+"http://opencpu_server/ocpu/tmp/x0070e5f26d1d9d/files/tm_series_decomposition.jpg"
 ]
 ```
 see specific example call: [TimeSeriesDecomposition.txt](https://github.com/ubitech/tng-profiler/blob/master/files/TimeSeriesDecomposition.txt)
