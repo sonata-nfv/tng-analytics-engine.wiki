@@ -2,6 +2,7 @@
   * [Architecture](https://github.com/sonata-nfv/tng-profiler/wiki/Architecture)
   * [APIs](https://github.com/sonata-nfv/tng-profiler/wiki/APIs)
     * [Get analytic services](https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services)
+    * [Get analytic Results](https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-Results)
     * [Get metrics](https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id)
     * [Execute Analytic Service for vnv test](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-test)
     * [Execute Analytic Service for sdk experiment (input from Prometheus)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-experiment(s)----Prometheus)
