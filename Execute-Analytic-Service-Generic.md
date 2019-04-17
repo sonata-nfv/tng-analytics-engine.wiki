@@ -41,22 +41,25 @@ and html result file : [indicative_results](https://github.com/ubitech/tng-profi
 ## Scatter plot with embedded linear regression model
 See via a cScatter plot how all two metrics depend on each other based on their linear regression model:
 ```
-{"start":"2019-04-10T12:00:00.781Z",
-	"end":"2019-04-10T13:00:00.781Z",
+{"start":"2019-04-12T07:00:00.781Z",
+	"end":"2019-04-12T13:00:00.781Z",
 	"step":"3m",
-        "name":"LinearRegression",
-        "vendor":"matilda",
-	"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_system_load_load_average{chart='system.load',dimension='load15',family='load',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}","netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_system_cpu_time___average{chart='apps.cpu_system',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
-	
+    "name":"LinearRegression",
+    "vendor":"matilda",
+    "callback":"http://localhost:8082/analytic_service/124/status",
+		"metrics":["netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_system_load_load_average{chart='system.load',dimension='load15',family='load',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}","netdata:jmSRafpAkY:Gi2E9NYbxy:J9emWzWSbq_apps_cpu_system_cpu_time___average{chart='apps.cpu_system',dimension='containers',family='cpu',instance='[fc97:3759:ced:3b1a:209e:36d9:515a:22e2]:19999',job='netdata'}"]
 }
 ```
 
 A response example should be:
 ```
-[
-"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/finaldata.csv",
-"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/metricsCombination.html"
-]
+[{
+	"result": "http://212.101.173.35/ocpu/tmp/x0774a0629508ec/files/finaldata.csv",
+	"type": "csv"
+}, {
+	"result": "http://212.101.173.35/ocpu/tmp/x0774a0629508ec/files/metricsCombination.html",
+	"type": "html"
+}]
 ```
 see specific example call: [linearRegressionSampleCall.txt](https://github.com/ubitech/tng-profiler/blob/master/files/linearRegressionSampleCall.txt)
 and html result file : [indicative_results](https://github.com/ubitech/tng-profiler/tree/master/files/results)
