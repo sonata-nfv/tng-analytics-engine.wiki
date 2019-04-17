@@ -1,4 +1,4 @@
-#### 3. Get available analytic services
+#### Get available analytic services
 
 **Scope:** This functionality is used for fetching all available analytic services on behalf of the profiler
 
