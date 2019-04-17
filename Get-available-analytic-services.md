@@ -11,6 +11,8 @@ The fields to get back are:
 * **uri**: the URI of the analytic service 
 * **description**: description of what the analytic service offers
 * **constraints**: constraints of the the analytic service (ex. the first metric to send will be considered as the dependent variable of the analysis)
+* **results**: JSONArray with the analytics service result files
+
 
 A response example should be:
 
@@ -22,21 +24,24 @@ A response example should be:
 ```
 [{
 	"name": "ChordDiagram",
-	"description": "provide chordDiagram",
-	"id": "5cb0aa90c762a73b799736e9",
-	"constraints": "no constraints. you can select as much metrics you wish. if metrics field is empty then all Prometheus available network service metrics will be participate at the analysis",
+	"description": "Provide a correlogram in the form of an interactive Chord diagram",
+	"id": "5cb6f6cb5c2d9d32d860fd6c",
+	"constraints": "Select the set of metrics (more than one) to be used for the calculation of the correlation matrix",
+	"results": ["correlation_page.html", "correlation_matrix.csv", "correlation_matrix.json", "metrics_appendix_simple.csv"],
 	"url": "/ocpu/library/Physiognomica/R/getChordDiagramFromPrometheusMetrics"
 }, {
 	"name": "TimeSeriesDecomposition",
-	"description": "provide TimeSeriesDecomposition",
-	"id": "5cb0aa90c762a73b799736ea",
-	"constraints": "you should provide only one analytic metric",
+	"description": "Provide a decomposition of a time series in seasonal, trend, and remainder parts",
+	"id": "5cb6f6cb5c2d9d32d860fd6d",
+	"constraints": "Select one metric to be used for time series decomposition",
+	"results": ["time_series_decomposition.html", "tm_series_decomposition.jpg"],
 	"url": "/ocpu/library/Physiognomica/R/timeSeriesDecomposition"
 }, {
 	"name": "LinearRegression",
-	"description": "provide LinearRegression",
-	"id": "5cb0aa90c762a73b799736eb",
-	"constraints": "you should provide only two analytic metric",
+	"description": "Provide a linear regression model along with a scatterplot",
+	"id": "5cb6f6cb5c2d9d32d860fd6e",
+	"constraints": "Select the dependent and intenpendent variable for the linear regression model",
+	"results": ["finaldata.csv", "metricsCombination.html"],
 	"url": "/ocpu/library/Physiognomica/R/combinePrometheusMetrics"
 }]
 ```
