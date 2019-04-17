@@ -2,7 +2,7 @@
 
 **Scope:** This functionality is used for fetching all available analytic services results 
 
-**REST - API:** <http://profiler_server_IP_address/results/list>
+**REST - API (GET):** <http://profiler_server_IP_address/results/list>
 
 The result of such a call is a JSONArray that contains all information regarding the available analytic services results
 The fields to get back are: 
