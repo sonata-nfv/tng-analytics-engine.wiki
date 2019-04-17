@@ -11,7 +11,7 @@
         "step": "The frequency of getting data from Prometheus. This is an optional field",
         "vendor": "Vendor name. supported names are 5gtango, k8s, matilda",
 	"metrics": "JSONArray. This is an optional field",
-        "callback": "callback url for posting by GET the analytic service results status"
+        "callback": "callback url for triggering by GET when the analytic service is completed. callback url should return a string with an id reference to the analytic service results object"
 }
 ```
 Some examples are:
