@@ -7,6 +7,8 @@
 The result of such a call is a JSONObject that contains all information regarding the available analytic services result
 The fields to get back are: 
 
+* **status**: can be SUCCESS or ERROR 
+* **executionMessage**: the message on behalf of the profiler
 * **analyticServiceName**: the name of the analytic service 
 * **callbackid**: the callback id supported by the consumption service 
 * **id**: the id of the analytic result record
