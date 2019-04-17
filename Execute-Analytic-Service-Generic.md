@@ -29,12 +29,19 @@ See via a chord diagram how all metrics coming from an application graph are rel
 
 A response example should be:
 ```
-[
-"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/correlation_page.html",
-"http://opencpu_server/ocpu/tmp/x0bdf11b5f51959/files/correlation_matrix.csv",
-"http://opencpu_server/ocpu/tmp/x052365bdc6d09a/files/correlation_matrix.json",
-"http://opencpu_server/ocpu/tmp/x0d8b61dcbe8022/files/metrics_appendix_simple.csv
-]
+ [{
+ 	"result": "http://opencpu_server/ocpu/tmp/x0ee94c67bf3b17/files/correlation_matrix.csv",
+ 	"type": "csv"
+ }, {
+ 	"result": "http://opencpu_server/ocpu/tmp/x0ee94c67bf3b17/files/correlation_matrix.json",
+ 	"type": "json"
+ }, {
+ 	"result": "http://opencpu_server/ocpu/tmp/x0ee94c67bf3b17/files/correlation_page.html",
+ 	"type": "html"
+ }, {
+ 	"result": "http://opencpu_server/ocpu/tmp/x0ee94c67bf3b17/files/metrics_appendix.csv",
+ 	"type": "csv"
+ }]
 ```
 see specific example call: [ChordDiagramSampleCall.txt](https://github.com/ubitech/tng-profiler/blob/master/files/ChordDiagramSampleCall.txt)
 and html result file : [indicative_results](https://github.com/ubitech/tng-profiler/tree/master/files/results)
@@ -55,10 +62,10 @@ See via a cScatter plot how all two metrics depend on each other based on their 
 A response example should be:
 ```
 [{
-	"result": "http://212.101.173.35/ocpu/tmp/x0774a0629508ec/files/finaldata.csv",
+	"result": "http://opencpu_server/ocpu/tmp/x0774a0629508ec/files/finaldata.csv",
 	"type": "csv"
 }, {
-	"result": "http://212.101.173.35/ocpu/tmp/x0774a0629508ec/files/metricsCombination.html",
+	"result": "http://opencpu_server/ocpu/tmp/x0774a0629508ec/files/metricsCombination.html",
 	"type": "html"
 }]
 ```
@@ -81,10 +88,13 @@ Decompose a Prometheus time series metric.
 
 A response example should be:
 ```
-[
-"http://opencpu_server/ocpu/tmp/x0070e5f26d1d9d/files/time_series_decomposition.html",
-"http://opencpu_server/ocpu/tmp/x0070e5f26d1d9d/files/tm_series_decomposition.jpg"
-]
+ [{
+ 	"result": "http://opencpu_server/ocpu/tmp/x0740a97e4fc8fb/files/time_series_decomposition.html",
+ 	"type": "html"
+ }, {
+ 	"result": "http://opencpu_server/ocpu/tmp/x0740a97e4fc8fb/files/tm_series_decomposition.jpg",
+ 	"type": "img"
+ }]
 ```
 see specific example call: [TimeSeriesDecomposition.txt](https://github.com/ubitech/tng-profiler/blob/master/files/TimeSeriesDecomposition.txt)
 and html result file : [indicative_results](https://github.com/ubitech/tng-profiler/tree/master/files/results)
