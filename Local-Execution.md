@@ -7,6 +7,7 @@ make sure select ENV MONGO_DB localhost at tng-analytics-engine dockerfile
 
 
 ### Run analytics engine via docker compose 
+-if tests are enabled-  
 `mvn -DPHYSIOG_URL='http://analyticserver' -DPROMETHEUS_URL='http://pre-int-vnv-bcn.5gtango.eu:9090' -DMONITORING_ENGINE='http://pre-int-vnv-bcn.5gtango.eu:8000' clean install`  
 
 `docker-compose build --no-cache tng-analytics-engine `  
