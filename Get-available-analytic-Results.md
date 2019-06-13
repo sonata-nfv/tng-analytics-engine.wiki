@@ -18,43 +18,26 @@ A response example should be:
 **Response - JSONArray**
 ```
 [{
-	"analyticServiceName": "LinearRegression",
-	"callbackid": "124",
-	"id": "5cb70d375c2d9d5271081138",
+	"analyticServiceName": "multiple_linear_regression",
+        "callbackid": "124",
+	"executionDate": "Thu Jun 13 09:07:24 UTC 2019",
+	"executionMessage": "The analytic service has succesfully completed.",
+	"id": "5d02124c429b0b00017a7e3f",
 	"results": [{
-		"result": "http://opencpu_server/ocpu/tmp/x0b55046f9d6727/files/finaldata.csv",
-		"type": "csv"
-	}, {
-		"result": "http://opencpu_server/ocpu/tmp/x0b55046f9d6727/files/metricsCombination.html",
+		"result": "http://tng-analytics-rserver/ocpu/tmp/x0803495d918ea2/files/multiple_linear_regression.html",
 		"type": "html"
-	}]
+	}],
+	"status": "SUCCESS"
 }, {
-	"analyticServiceName": "TimeSeriesDecomposition",
-	"callbackid": "343423",
-	"id": "5cb70fb05c2d9d5552daa1a1",
+	"analyticServiceName": "multiple_linear_regression",
+        "callbackid": "343423",
+	"executionDate": "Thu Jun 13 09:08:55 UTC 2019",
+	"executionMessage": "The analytic service has succesfully completed.",
+	"id": "5d0212a7429b0b00017a7e40",
 	"results": [{
-		"result": "http://opencpu_server/ocpu/tmp/x0db17a1d1105ab/files/time_series_decomposition.html",
+		"result": "http://tng-analytics-rserver/ocpu/tmp/x03c024f1b9ae6f/files/multiple_linear_regression.html",
 		"type": "html"
-	}, {
-		"result": "http://opencpu_server/ocpu/tmp/x0db17a1d1105ab/files/tm_series_decomposition.jpg",
-		"type": "img"
-	}]
-}, {
-	"analyticServiceName": "ChordDiagram",
-	"callbackid": "124",
-	"id": "5cb70fc45c2d9d5552daa1a2",
-	"results": [{
-		"result": "http://opencpu_server/ocpu/tmp/x0047071b305128/files/correlation_matrix.csv",
-		"type": "csv"
-	}, {
-		"result": "http://opencpu_server/ocpu/tmp/x0047071b305128/files/correlation_matrix.json",
-		"type": "json"
-	}, {
-		"result": "http://opencpu_server/ocpu/tmp/x0047071b305128/files/correlation_page.html",
-		"type": "html"
-	}, {
-		"result": "http://opencpu_server/ocpu/tmp/x0047071b305128/files/metrics_appendix.csv",
-		"type": "csv"
-	}]
+	}],
+	"status": "SUCCESS"
 }]
 ```
