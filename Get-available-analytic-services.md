@@ -23,25 +23,46 @@ A response example should be:
 **Response - JSONArray**
 ```
 [{
-	"name": "ChordDiagram",
-	"description": "Provide a correlogram in the form of an interactive Chord diagram",
-	"id": "5cb6f6cb5c2d9d32d860fd6c",
+	"name": "correlogram",
+	"description": "Provide a correlogram with high statistical correlations between metrics",
+	"id": "5d025050429b0b00017a7e41",
 	"constraints": "Select the set of metrics (more than one) to be used for the calculation of the correlation matrix",
-	"results": ["correlation_page.html", "correlation_matrix.csv", "correlation_matrix.json", "metrics_appendix_simple.csv"],
-	"url": "/ocpu/library/Physiognomica/R/getChordDiagramFromPrometheusMetrics"
+	"results": ["correlogram.html"],
+	"url": "/ocpu/library/Physiognomica/R/correlogram"
+}, {
+	"name": "chord",
+	"description": "Provide a correlogram with high statistical correlations between metrics via an interactive chord diagram",
+	"id": "5d025050429b0b00017a7e42",
+	"constraints": "Select the set of metrics (more than one) to be used for the calculation of the correlation matrix",
+	"results": ["correlation_page.html"],
+	"url": "/ocpu/library/Physiognomica/R/chord"
 }, {
 	"name": "TimeSeriesDecomposition",
 	"description": "Provide a decomposition of a time series in seasonal, trend, and remainder parts",
-	"id": "5cb6f6cb5c2d9d32d860fd6d",
+	"id": "5d025050429b0b00017a7e43",
 	"constraints": "Select one metric to be used for time series decomposition",
-	"results": ["time_series_decomposition.html", "tm_series_decomposition.jpg"],
-	"url": "/ocpu/library/Physiognomica/R/timeSeriesDecomposition"
+	"results": ["time_series_decomposition.html"],
+	"url": "/ocpu/library/Physiognomica/R/time_series_decomposition"
 }, {
-	"name": "LinearRegression",
+	"name": "linear_regression",
 	"description": "Provide a linear regression model along with a scatterplot",
-	"id": "5cb6f6cb5c2d9d32d860fd6e",
+	"id": "5d025050429b0b00017a7e44",
 	"constraints": "Select the dependent and intenpendent variable for the linear regression model",
-	"results": ["finaldata.csv", "metricsCombination.html"],
-	"url": "/ocpu/library/Physiognomica/R/combinePrometheusMetrics"
+	"results": ["linear_regression.html"],
+	"url": "/ocpu/library/Physiognomica/R/linear_regression"
+}, {
+	"name": "multiple_linear_regression",
+	"description": "Provide a multiple linear regression model along with composed visualizations",
+	"id": "5d025050429b0b00017a7e45",
+	"constraints": "Select the dependent and intenpendent variable for the linear regression model",
+	"results": ["multiple_linear_regression.html"],
+	"url": "/ocpu/library/Physiognomica/R/multiple_linear_regression"
+}, {
+	"name": "test",
+	"description": "test",
+	"id": "5d025050429b0b00017a7e46",
+	"constraints": "test",
+	"results": ["console"],
+	"url": "/ocpu/library/Physiognomica/R/test"
 }]
 ```
