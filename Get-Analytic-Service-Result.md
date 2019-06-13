@@ -20,15 +20,15 @@ A response example should be:
 **Response - JSONArray**
 ```
 {
-	"id": "5cb70d375c2d9d5271081138",
-	"callbackid": "124",
-	"analyticServiceName": "LinearRegression",
+	"analyticServiceName": "multiple_linear_regression",
+        "callbackid": "124",
+	"executionDate": "Thu Jun 13 09:07:24 UTC 2019",
+	"executionMessage": "The analytic service has succesfully completed.",
+	"id": "5d02124c429b0b00017a7e3f",
 	"results": [{
-		"result": "http://opencpu_server/ocpu/tmp/x0b55046f9d6727/files/finaldata.csv",
-		"type": "csv"
-	}, {
-		"result": "http://opencpu_server/ocpu/tmp/x0b55046f9d6727/files/metricsCombination.html",
+		"result": "http://tng-analytics-rserver/ocpu/tmp/x0803495d918ea2/files/multiple_linear_regression.html",
 		"type": "html"
-	}]
+	}],
+	"status": "SUCCESS"
 }
 ```
