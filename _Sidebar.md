@@ -4,7 +4,9 @@
     * [Get analytic services list](https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-services)
     * [Get analytic Results list](https://github.com/sonata-nfv/tng-profiler/wiki/Get-available-analytic-Results)
     * [Get analytic Service Result](https://github.com/sonata-nfv/tng-profiler/wiki/Get-Analytic-Service-Result )   
-    * [Get metrics per nsr_id (vnv)](https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id)
+    * [Get metrics per vnv nsr_id (vnv)](https://github.com/sonata-nfv/tng-profiler/wiki/Get-Prometheus-metrics-per-nsr_id)
+    * [Get metrics per vnv test results uuid (vnv)](https://github.com/sonata-nfv/tng-analytics-engine/wiki/Get-Prometheus-metrics-per-vnv-test-result-uuid
+)
     * [Execute Analytic Service for vnv test](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-test)
     * [Execute Analytic Service for sdk experiment (input from Prometheus)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-specific-experiment(s)----Prometheus)
     * [Execute Analytic Service for sdk experiment (input from csv)](https://github.com/sonata-nfv/tng-profiler/wiki/Execute-Analytic-Service-for-sdk-experiment-(input-from-csv))
