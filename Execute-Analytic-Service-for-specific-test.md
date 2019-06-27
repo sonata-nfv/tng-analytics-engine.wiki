@@ -16,3 +16,4 @@
 	"metrics": "JSONArray. This is an optional field"
 }
 ```
+This is an asynchronous call. The results can be fetched by [Get available analytic Results](https://github.com/sonata-nfv/tng-analytics-engine/wiki/Get-available-analytic-Results) API.
