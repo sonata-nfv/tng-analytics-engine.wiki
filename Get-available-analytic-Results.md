@@ -41,3 +41,19 @@ A response example should be:
 	"status": "SUCCESS"
 }]
 ```
+In case the analytics engine is used by 5gtango VnV the results have some extra fields
+```
+[{
+	"metadata": {
+		"testr_uuid": "e4b414f7-1a7d-449e-b648-e89319fb4aed",
+		"test_uuid": "774c7270-549d-4d7b-9397-b9507ecd014a"
+	},
+	"analyticServiceName": "test",
+	"executionDate": "Thu Oct 24 11:01:42 UTC 2019",
+	"analyticProcessFriendlyName": "test1",
+	"executionMessage": "The analytic service has succesfully completed.",
+	"id": "5db18496a927cb0001a751f4",
+	"results": [],
+	"status": "SUCCESS"
+}]
+```
