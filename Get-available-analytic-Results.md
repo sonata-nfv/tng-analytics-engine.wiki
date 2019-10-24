@@ -8,9 +8,11 @@ The result of such a call is a JSONArray that contains all information regarding
 The fields to get back are: 
 
 * **analyticServiceName**: the name of the analytic service 
+* **analyticProcessFriendlyName**: the friendly name of the analytic process as provided by the end user 
 * **callbackid**: the callback id supported by the consumption service 
 * **id**: the id of the analytic result record
 * **results**: JSONArray with the analytics service result urls
+* **metadata**: JSONObject with metadata details (optional)
 
 
 A response example should be:
