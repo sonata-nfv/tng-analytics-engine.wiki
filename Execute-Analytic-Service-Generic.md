@@ -7,6 +7,7 @@
 {
         "periods": "JSONArray with start and end timestamps. The start and end datetime should be synchronized with Prometheus instance clock",
         "name": "String with the name of the analytic service",
+        "process_friendly_name": "String with the name of the friendly name of the analytic process",
         "step": "The frequency of getting data from Prometheus. This is an optional field",
         "vendor": "Vendor name. supported names are 5gtango.vnv, 5gtango.sp, k8s, matilda",
 	"metrics": "JSONArray. This is an optional field",
