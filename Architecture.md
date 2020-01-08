@@ -1,11 +1,12 @@
-The high level architectural approach of the “Profiler” component is depicted below:
-![](https://github.com/sonata-nfv/tng-profiler/blob/master/images/tng_profiler.png)
+The high level architectural approach of the “Analytics Engine” component is depicted below:
+![](https://github.com/sonata-nfv/tng-analytics-engine/blob/master/images/analyticsenginearchitecture.png)
 
-The “Profiler” consumes time series data that are collected during the execution of a V&V or an SDK trial.   
-The “Profiler” has the capacity to register one of more analysis processes. Registration and support of analysis processes is based on the OpenCPU framework for embedded scientific computing. Analysis processes can be implemented in any programming language and should be accessible by the “Profiler” based on the OpenCPU API. The OpenCPU API acts as a middle layer interface to R, a software programming language for statistical computing, however it is also compatible with any language or framework that can handle HTTP.   
-The “Profiler” is responsible for defining the specific analysis templates that drive the configuration of the execution of the analysis processes. It is also responsible for executing on demand these templates and subsequently saving the analysis results at the “Profiler” local storage (mongoDB) and then generating a user friendly final report.  
+The “Analytics Engine” consumes time series data that are collected during the execution of a V&V or an SDK trial.   
+The “Analytics Engine” has the capacity to register one or more analysis services. Analytic services can be implemented in both R and Python statistical languages. 
 
-At the current phase, a set of initial algorithms are considered mainly developed in R, however, the overall implementation facilitates the incremental addition of further analysis mechanisms. A set of indicative but important -based on pilots requirements- analysis processes that are under development regard:  
+The “Analytics Engine” is responsible for defining the specific analysis templates that drive the configuration of the execution of the analysis processes. It is also responsible for executing on demand these templates and subsequently saving the analysis results at the “Analytics Engine” local storage and then generating a user friendly final report.  
+
+A set of indicative but important -based on pilots requirements- analysis services that are currently supported are:  
 
 * Resource efficiency analysis, aiming to identify trends and capacity limits in resources consumption. The monitored metrics combine a resources_usage metric (e.g. CPU, memory) with a service output metric (e.g. traffic served, http requests served, active users, number of sessions). A visualisation/graph is produced with the resource usage metric in the x axis and the service output metric in the y axis. Min and max values for resources efficiency can be estimated. A linear regression model can be also produced, highlighting correlation among the monitored values and p-value.
 * Elasticity efficiency, applied taking as prerequisite the application of an elasticity policy via an NFVO (e.g. the SP). Elasticity efficiency may be expressed as a pair of discrete metrics (Application Capacity Change as output and Capacity Change Lead Time as input). Application Capacity Change is the incremental capacity change related to a scaling action. Capacity Change Lead Time is the time required for a capacity change. Both metrics are going to be depicted in relevant visualisations.
