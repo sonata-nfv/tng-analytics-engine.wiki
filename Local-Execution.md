@@ -14,3 +14,8 @@ Configure accordingly the prometheus url at [tng-analytics-engine Dockerfile](ht
 
 `docker-compose build --no-cache tng-analytics-engine `  
 `docker-compose up`  
+
+
+---notes for running locally the containers---
+docker run -i -p 8086:80 -v asset-volume:/var/www/html  -td tng-analytics-engine
+docker run -p 8085:8085  --volumes-from tng-analytics-results  --name tng-analytics-engine tng-analytics-engine
